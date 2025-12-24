@@ -1,0 +1,1 @@
+<h1 class="mt-20 text-4xl font-semibold text-white">Página não encontrada.</h1>
